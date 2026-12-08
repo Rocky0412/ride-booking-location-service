@@ -1,0 +1,173 @@
+
+------------------------------------------------------------
+Root project 'LocationService'
+------------------------------------------------------------
+
+runtimeClasspath - Runtime classpath of source set 'main'.
++--- org.springframework.boot:spring-boot-devtools -> 4.2.0
+|    +--- org.springframework.boot:spring-boot:4.2.0
+|    |    +--- org.springframework:spring-core:7.1.0
+|    |    |    +--- commons-logging:commons-logging:1.3.5 -> 1.4.0
+|    |    |    \--- org.jspecify:jspecify:1.0.1
+|    |    \--- org.springframework:spring-context:7.1.0
+|    |         +--- org.springframework:spring-aop:7.1.0
+|    |         |    +--- org.springframework:spring-beans:7.1.0
+|    |         |    |    \--- org.springframework:spring-core:7.1.0 (*)
+|    |         |    \--- org.springframework:spring-core:7.1.0 (*)
+|    |         +--- org.springframework:spring-beans:7.1.0 (*)
+|    |         +--- org.springframework:spring-core:7.1.0 (*)
+|    |         +--- org.springframework:spring-expression:7.1.0
+|    |         |    \--- org.springframework:spring-core:7.1.0 (*)
+|    |         \--- io.micrometer:micrometer-observation:1.18.0
+|    |              +--- org.jspecify:jspecify:1.0.1
+|    |              \--- io.micrometer:micrometer-commons:1.18.0
+|    |                   \--- org.jspecify:jspecify:1.0.1
+|    \--- org.springframework.boot:spring-boot-autoconfigure:4.2.0
+|         \--- org.springframework.boot:spring-boot:4.2.0 (*)
++--- org.springframework.boot:spring-boot-starter-webmvc -> 4.2.0
+|    +--- org.springframework.boot:spring-boot-starter:4.2.0
+|    |    +--- org.springframework.boot:spring-boot-starter-logging:4.2.0
+|    |    |    +--- ch.qos.logback:logback-classic:1.6.6
+|    |    |    |    +--- ch.qos.logback:logback-core:1.6.6
+|    |    |    |    \--- org.slf4j:slf4j-api:2.0.19 -> 2.0.20
+|    |    |    +--- org.apache.logging.log4j:log4j-to-slf4j:2.26.1
+|    |    |    |    +--- org.apache.logging.log4j:log4j-api:2.26.1
+|    |    |    |    \--- org.slf4j:slf4j-api:2.0.17 -> 2.0.20
+|    |    |    \--- org.slf4j:jul-to-slf4j:2.0.20
+|    |    |         \--- org.slf4j:slf4j-api:2.0.20
+|    |    +--- org.springframework.boot:spring-boot-autoconfigure:4.2.0 (*)
+|    |    +--- jakarta.annotation:jakarta.annotation-api:3.0.0
+|    |    \--- org.yaml:snakeyaml:2.7
+|    +--- org.springframework.boot:spring-boot-starter-jackson:4.2.0
+|    |    +--- org.springframework.boot:spring-boot-starter:4.2.0 (*)
+|    |    \--- org.springframework.boot:spring-boot-jackson:4.2.0
+|    |         +--- org.springframework.boot:spring-boot:4.2.0 (*)
+|    |         \--- tools.jackson.core:jackson-databind:3.1.8
+|    |              +--- com.fasterxml.jackson.core:jackson-annotations:2.21
+|    |              +--- tools.jackson.core:jackson-core:3.1.8
+|    |              |    \--- tools.jackson:jackson-bom:3.1.8
+|    |              |         +--- com.fasterxml.jackson.core:jackson-annotations:2.21 (c)
+|    |              |         +--- tools.jackson.core:jackson-core:3.1.8 (c)
+|    |              |         \--- tools.jackson.core:jackson-databind:3.1.8 (c)
+|    |              \--- tools.jackson:jackson-bom:3.1.8 (*)
+|    +--- org.springframework.boot:spring-boot-starter-tomcat:4.2.0
+|    |    +--- org.springframework.boot:spring-boot-starter:4.2.0 (*)
+|    |    +--- org.springframework.boot:spring-boot-starter-tomcat-runtime:4.2.0
+|    |    |    +--- org.springframework.boot:spring-boot-tomcat:4.2.0
+|    |    |    |    +--- org.springframework.boot:spring-boot-web-server:4.2.0
+|    |    |    |    |    +--- org.springframework.boot:spring-boot:4.2.0 (*)
+|    |    |    |    |    \--- org.springframework:spring-web:7.1.0
+|    |    |    |    |         +--- org.springframework:spring-beans:7.1.0 (*)
+|    |    |    |    |         +--- org.springframework:spring-core:7.1.0 (*)
+|    |    |    |    |         \--- io.micrometer:micrometer-observation:1.18.0 (*)
+|    |    |    |    +--- org.apache.tomcat.embed:tomcat-embed-core:11.0.27
+|    |    |    |    \--- jakarta.annotation:jakarta.annotation-api:3.0.0
+|    |    |    +--- org.springframework.boot:spring-boot-web-server:4.2.0 (*)
+|    |    |    +--- jakarta.annotation:jakarta.annotation-api:3.0.0
+|    |    |    +--- org.apache.tomcat.embed:tomcat-embed-core:11.0.27
+|    |    |    +--- org.apache.tomcat.embed:tomcat-embed-el:11.0.27
+|    |    |    \--- org.apache.tomcat.embed:tomcat-embed-websocket:11.0.27
+|    |    |         \--- org.apache.tomcat.embed:tomcat-embed-core:11.0.27
+|    |    \--- org.springframework.boot:spring-boot-tomcat:4.2.0 (*)
+|    +--- org.springframework.boot:spring-boot-http-converter:4.2.0
+|    |    +--- org.springframework.boot:spring-boot:4.2.0 (*)
+|    |    \--- org.springframework:spring-web:7.1.0 (*)
+|    \--- org.springframework.boot:spring-boot-webmvc:4.2.0
+|         +--- org.springframework.boot:spring-boot-http-converter:4.2.0 (*)
+|         +--- org.springframework.boot:spring-boot-servlet:4.2.0
+|         |    +--- org.springframework.boot:spring-boot:4.2.0 (*)
+|         |    \--- org.springframework:spring-web:7.1.0 (*)
+|         +--- org.springframework:spring-web:7.1.0 (*)
+|         \--- org.springframework:spring-webmvc:7.1.0
+|              +--- org.springframework:spring-aop:7.1.0 (*)
+|              +--- org.springframework:spring-beans:7.1.0 (*)
+|              +--- org.springframework:spring-context:7.1.0 (*)
+|              +--- org.springframework:spring-core:7.1.0 (*)
+|              +--- org.springframework:spring-expression:7.1.0 (*)
+|              \--- org.springframework:spring-web:7.1.0 (*)
+\--- org.springframework.boot:spring-boot-starter-data-redis -> 4.2.0
+     +--- org.springframework.boot:spring-boot-starter:4.2.0 (*)
+     +--- org.springframework.boot:spring-boot-data-redis:4.2.0
+     |    +--- org.springframework.boot:spring-boot-netty:4.2.0
+     |    |    +--- io.netty:netty-common:4.2.20.Final
+     |    |    \--- org.springframework.boot:spring-boot:4.2.0 (*)
+     |    +--- org.springframework.boot:spring-boot:4.2.0 (*)
+     |    +--- org.springframework.boot:spring-boot-data-commons:4.2.0
+     |    |    +--- org.springframework.boot:spring-boot:4.2.0 (*)
+     |    |    +--- org.springframework.boot:spring-boot-persistence:4.2.0
+     |    |    |    +--- org.springframework.boot:spring-boot:4.2.0 (*)
+     |    |    |    \--- org.springframework:spring-tx:7.1.0
+     |    |    |         +--- org.springframework:spring-beans:7.1.0 (*)
+     |    |    |         \--- org.springframework:spring-core:7.1.0 (*)
+     |    |    \--- org.springframework.data:spring-data-commons:4.2.0
+     |    |         +--- org.springframework:spring-core:7.1.0 (*)
+     |    |         +--- org.springframework:spring-beans:7.1.0 (*)
+     |    |         \--- org.slf4j:slf4j-api:2.0.20
+     |    +--- org.springframework.boot:spring-boot-transaction:4.2.0
+     |    |    +--- org.springframework.boot:spring-boot:4.2.0 (*)
+     |    |    +--- org.springframework.boot:spring-boot-persistence:4.2.0 (*)
+     |    |    \--- org.springframework:spring-tx:7.1.0 (*)
+     |    +--- io.lettuce:lettuce-core:7.8.0.RELEASE
+     |    |    +--- redis.clients.authentication:redis-authx-core:0.1.1-beta2
+     |    |    |    \--- org.slf4j:slf4j-api:1.7.36 -> 2.0.20
+     |    |    +--- io.netty:netty-common:4.2.17.Final -> 4.2.20.Final
+     |    |    +--- io.netty:netty-handler:4.2.17.Final -> 4.2.20.Final
+     |    |    |    +--- io.netty:netty-common:4.2.20.Final
+     |    |    |    +--- io.netty:netty-resolver:4.2.20.Final
+     |    |    |    |    \--- io.netty:netty-common:4.2.20.Final
+     |    |    |    +--- io.netty:netty-buffer:4.2.20.Final
+     |    |    |    |    \--- io.netty:netty-common:4.2.20.Final
+     |    |    |    +--- io.netty:netty-transport:4.2.20.Final
+     |    |    |    |    +--- io.netty:netty-common:4.2.20.Final
+     |    |    |    |    +--- io.netty:netty-buffer:4.2.20.Final (*)
+     |    |    |    |    \--- io.netty:netty-resolver:4.2.20.Final (*)
+     |    |    |    +--- io.netty:netty-transport-native-unix-common:4.2.20.Final
+     |    |    |    |    +--- io.netty:netty-common:4.2.20.Final
+     |    |    |    |    +--- io.netty:netty-buffer:4.2.20.Final (*)
+     |    |    |    |    \--- io.netty:netty-transport:4.2.20.Final (*)
+     |    |    |    \--- io.netty:netty-codec-base:4.2.20.Final
+     |    |    |         +--- io.netty:netty-common:4.2.20.Final
+     |    |    |         +--- io.netty:netty-buffer:4.2.20.Final (*)
+     |    |    |         \--- io.netty:netty-transport:4.2.20.Final (*)
+     |    |    +--- io.netty:netty-transport:4.2.17.Final -> 4.2.20.Final (*)
+     |    |    +--- io.projectreactor:reactor-core:3.8.7 -> 3.9.0
+     |    |    |    +--- org.reactivestreams:reactive-streams:1.0.4
+     |    |    |    \--- org.jspecify:jspecify:1.0.1
+     |    |    \--- io.netty:netty-resolver-dns:4.2.17.Final -> 4.2.20.Final
+     |    |         +--- io.netty:netty-common:4.2.20.Final
+     |    |         +--- io.netty:netty-buffer:4.2.20.Final (*)
+     |    |         +--- io.netty:netty-resolver:4.2.20.Final (*)
+     |    |         +--- io.netty:netty-transport:4.2.20.Final (*)
+     |    |         +--- io.netty:netty-codec-base:4.2.20.Final (*)
+     |    |         +--- io.netty:netty-codec-dns:4.2.20.Final
+     |    |         |    +--- io.netty:netty-common:4.2.20.Final
+     |    |         |    +--- io.netty:netty-buffer:4.2.20.Final (*)
+     |    |         |    +--- io.netty:netty-transport:4.2.20.Final (*)
+     |    |         |    \--- io.netty:netty-codec-base:4.2.20.Final (*)
+     |    |         \--- io.netty:netty-handler:4.2.20.Final (*)
+     |    \--- org.springframework.data:spring-data-redis:4.2.0
+     |         +--- org.springframework.data:spring-data-keyvalue:4.2.0
+     |         |    +--- org.springframework.data:spring-data-commons:4.2.0 (*)
+     |         |    +--- org.springframework:spring-context:7.1.0 (*)
+     |         |    +--- org.springframework:spring-tx:7.1.0 (*)
+     |         |    \--- org.slf4j:slf4j-api:2.0.20
+     |         +--- org.springframework:spring-tx:7.1.0 (*)
+     |         +--- org.springframework:spring-oxm:7.1.0
+     |         |    +--- jakarta.xml.bind:jakarta.xml.bind-api:3.0.1 -> 4.0.5
+     |         |    |    \--- jakarta.activation:jakarta.activation-api:2.1.4
+     |         |    +--- org.springframework:spring-beans:7.1.0 (*)
+     |         |    \--- org.springframework:spring-core:7.1.0 (*)
+     |         +--- org.springframework:spring-aop:7.1.0 (*)
+     |         +--- org.springframework:spring-context-support:7.1.0
+     |         |    +--- org.springframework:spring-beans:7.1.0 (*)
+     |         |    +--- org.springframework:spring-context:7.1.0 (*)
+     |         |    \--- org.springframework:spring-core:7.1.0 (*)
+     |         \--- org.slf4j:slf4j-api:2.0.20
+     \--- org.springframework:spring-messaging:7.1.0
+          +--- org.springframework:spring-beans:7.1.0 (*)
+          \--- org.springframework:spring-core:7.1.0 (*)
+
+(c) - A dependency constraint, not a dependency. The dependency affected by the constraint occurs elsewhere in the tree.
+(*) - Indicates repeated occurrences of a transitive dependency subtree. Gradle expands transitive dependency subtrees only once per project; repeat occurrences only display the root of the subtree, followed by this annotation.
+
+A web-based, searchable dependency report is available by adding the --scan option.
